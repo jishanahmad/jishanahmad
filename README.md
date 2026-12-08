@@ -131,30 +131,24 @@ Building a modern data platform that transforms financial events into trusted, a
 
 ---
 
-### 02. Distributed Data Engineering & Spark Optimization
+### 02. Enterprise RAG Platform | Intelligent Knowledge Assistant
 
-<kbd>COMING SOON</kbd>
+<kbd>COMING SOON · Q1 2027</kbd>
 
-Deep dives into distributed processing and Spark engineering:
+**Building an enterprise-grade AI-powered knowledge retrieval platform.**
 
-- Spark execution internals and query optimization.
-- Partitioning, data skew and join strategies.
-- Adaptive Query Execution.
-- Memory management and resource tuning.
-- Performance benchmarking and troubleshooting.
+An end-to-end RAG pipeline that transforms enterprise documents into searchable knowledge, enabling context-aware question answering using LLMs, vector search and intelligent retrieval.
 
-### 03. Apache Iceberg Engineering
+**Key Focus Areas**
+- Document ingestion, processing and intelligent chunking.
+- Embeddings, vector databases and semantic search.
+- RAG orchestration using LangChain and LangGraph.
+- Context-aware LLM responses with source citations.
+- Retrieval accuracy, scalability and performance optimization.
 
-<kbd>COMING SOON</kbd>
+**Planned Stack:** `Python` `LangChain` `LangGraph` `Milvus` `LLMs` `RAG` `FastAPI`
 
-Exploring the internals of modern lakehouse table formats:
-
-- Metadata and snapshot management.
-- Data file compaction and optimization.
-- Schema and partition evolution.
-- Time travel and rollback.
-- Table maintenance and operational reliability.
-
+*Currently in the planning phase. Development and implementation targeted within the next 1–2 months.*
 ---
 
 ## 🏗️ ENGINEERING PHILOSOPHY
