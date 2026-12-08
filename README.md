@@ -1,178 +1,172 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-# JISHAN AHMAD \<img src="[https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif](https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif)" width="30">
+# JISHAN AHMAD 👋
 
-### LEAD DATA ENGINEER · DATA PLATFORM ARCHITECTURE · DISTRIBUTED SYSTEMS
+### LEAD DATA ENGINEER | DISTRIBUTED SYSTEMS | DATA PLATFORM ENGINEERING
 
-**I build data platforms that scale.**
+**Building scalable data platforms. Engineering distributed systems.**
 
-Designing reliable pipelines, distributed processing systems and modern lakehouse architectures that turn complex data into business value.
+I design reliable data pipelines, modern lakehouse architectures and high-performance data processing platforms.
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/jishanahmad](https://github.com/jishanahmad)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/jishan-ahmad/](https://www.linkedin.com/in/jishan-ahmad/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+<a href="https://github.com/jishanahmad">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/jishan-ahmad/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/EXPERIENCE-12%2B%20YEARS-0EA5E9?style=flat-square](https://img.shields.io/badge/EXPERIENCE-12%2B%20YEARS-0EA5E9?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/ENGINEERING-LEADERSHIP-8B5CF6?style=flat-square](https://img.shields.io/badge/ENGINEERING-LEADERSHIP-8B5CF6?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/FOCUS-DATA%20PLATFORMS-10B981?style=flat-square](https://img.shields.io/badge/FOCUS-DATA%20PLATFORMS-10B981?style=flat-square)"/>
+<img src="https://img.shields.io/badge/12%2B%20YEARS-EXPERIENCE-0EA5E9?style=flat-square"/>
+<img src="https://img.shields.io/badge/LEAD-ENGINEERING-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/DATA-PLATFORMS-10B981?style=flat-square"/>
 
-\</div>
-
----
-
-## ⚡ THE ENGINEERING PROFILE
-
-\<table>
-\<tr>
-\<td width="50%" align="center">
-
-### 12+
-
-**Years of IT Experience**
-
-\</td>
-\<td width="50%" align="center">
-
-### 50+
-
-**Enterprise Data Sources**
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" align="center">
-
-### 9
-
-**Engineers Led**
-
-\</td> \<td width="50%" align="center">
-
-### 30–60%
-
-**Spark Runtime Reduction**
-
-\</td> \</tr> \</table>
-
-I am a Lead Data Engineer focused on building enterprise-scale data engineering solutions, optimizing distributed workloads and designing reliable data platforms.
-
-My engineering interests sit at the intersection of:
-
-- **Architecture:** Designing scalable, maintainable data systems.
-- **Performance:** Optimizing Spark execution, resource utilization and data processing.
-- **Reliability:** Building resilient pipelines with monitoring, recovery and SLA-driven execution.
-- **Leadership:** Driving technical decisions, engineering standards and team delivery.
+</div>
 
 ---
 
-## 🧠 MY ENGINEERING TOOLKIT
+## ⚡ ENGINEERING AT A GLANCE
 
-\<div align="center">
+| 12+ Years | 50+ | 9 | 30–60% |
+|:---:|:---:|:---:|:---:|
+| IT Experience | Enterprise Data Sources | Engineers Led | Spark Runtime Reduction |
 
-### PROGRAMMING
+I am a Lead Data Engineer specializing in enterprise data platforms, distributed computing and modern data architecture.
 
-\<img src="[https://skillicons.dev/icons?i=python,java,bash,git&theme=dark](https://skillicons.dev/icons?i=python,java,bash,git\&theme=dark)"/>
+My focus is on building systems that are:
 
-### DATA ENGINEERING & DISTRIBUTED COMPUTING
+- **Scalable** — Handle growing data volumes and concurrent workloads.
+- **Performant** — Optimize distributed execution and resource utilization.
+- **Reliable** — Deliver production-grade pipelines with strong recovery and monitoring.
+- **Maintainable** — Apply modular architecture and reusable engineering practices.
 
-\<img src="[https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge\&logo=apachekafka\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Apache%20Iceberg-4B72B8?style=for-the-badge](https://img.shields.io/badge/Apache%20Iceberg-4B72B8?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Delta%20Lake-003366?style=for-the-badge](https://img.shields.io/badge/Delta%20Lake-003366?style=for-the-badge)"/>
+---
 
-### LAKEHOUSE & DATA TRANSFORMATION
+## 🧰 TECHNOLOGY ECOSYSTEM
 
-\<img src="[https://img.shields.io/badge/Databricks-EA3A31?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/Databricks-EA3A31?style=for-the-badge\&logo=databricks\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge\&logo=dbt\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Presto-5890FF?style=for-the-badge](https://img.shields.io/badge/Presto-5890FF?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Trino-DD00A1?style=for-the-badge](https://img.shields.io/badge/Trino-DD00A1?style=for-the-badge)"/>
+<div align="center">
 
-### ORCHESTRATION & PLATFORM ENGINEERING
+**LANGUAGES & DEVELOPMENT**
 
-\<img src="[https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge\&logo=apacheairflow\&logoColor=white)"/> \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions&theme=dark](https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions\&theme=dark)"/>
+<img src="https://skillicons.dev/icons?i=python,java,bash,git&theme=dark" alt="Python Java Bash Git"/>
 
-\</div>
+**DISTRIBUTED COMPUTING & STREAMING**
+
+<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Spark"/>
+<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka"/>
+<img src="https://img.shields.io/badge/Apache%20Iceberg-4B72B8?style=for-the-badge" alt="Iceberg"/>
+<img src="https://img.shields.io/badge/Delta%20Lake-003366?style=for-the-badge" alt="Delta Lake"/>
+
+**LAKEHOUSE & TRANSFORMATION**
+
+<img src="https://img.shields.io/badge/Databricks-EA3A31?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt"/>
+<img src="https://img.shields.io/badge/Presto-5890FF?style=for-the-badge" alt="Presto"/>
+<img src="https://img.shields.io/badge/Trino-DD00A1?style=for-the-badge" alt="Trino"/>
+
+**ORCHESTRATION & CLOUD**
+
+<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions&theme=dark" alt="AWS Docker Kubernetes GitHub Actions"/>
+
+</div>
+
+**Additional technologies:** SQL, Jinja, Spark Structured Streaming, Unity Catalog, AWS S3, Glue, EMR, Redshift, OpenShift, Apache Ranger and DataHub.
 
 ---
 
 ## 🚀 FEATURED ENGINEERING PROJECTS
 
-### 01 / FINANCIAL RISK INTELLIGENCE LAKEHOUSE
+### 01. Financial Risk Intelligence Lakehouse
 
-\<a href="[https://github.com/jishanahmad/financial-risk-intelligence-lakehouse](https://github.com/jishanahmad/financial-risk-intelligence-lakehouse)"> \<img src="[https://img.shields.io/badge/VIEW_PROJECT-Explore%20Repository-0EA5E9?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW_PROJECT-Explore%20Repository-0EA5E9?style=for-the-badge\&logo=github)"/> \</a>
+<a href="https://github.com/jishanahmad/financial-risk-intelligence-lakehouse">
+  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"/>
+</a>
 
-**Building an end-to-end streaming lakehouse for financial risk analytics.**
+**An end-to-end streaming lakehouse for financial risk analytics.**
 
-A practical implementation of modern data engineering architecture, demonstrating how raw financial events become trusted, analytics-ready datasets.
+Building a modern data platform that transforms financial events into trusted, analytics-ready datasets.
+
+**Architecture**
 
 ```text
-                 EVENT PRODUCERS
-                       |
-                       v
-                  APACHE KAFKA
-                       |
-                       v
-             DATABRICKS / PYSPARK
-                       |
-                       v
-                  BRONZE DELTA
-                       |
-                       v
-                    dbt CORE
-                       |
-              +--------+--------+
-              |        |        |
-              v        v        v
-           STAGING  INTERMEDIATE
-              |        |
-              +--------+
-                   |
-                   v
-               GOLD LAYER
-                   |
-                   v
-             RISK ANALYTICS
+       PYTHON EVENT PRODUCERS
+                 |
+                 v
+            AIVEN KAFKA
+                 |
+                 v
+       DATABRICKS / PYSPARK
+                 |
+                 v
+            BRONZE DELTA
+                 |
+                 v
+              DBT CORE
+                 |
+          +------+------+
+          |             |
+          v             v
+       SILVER         GOLD
+          |             |
+          v             v
+     INTERMEDIATE   RISK ANALYTICS
 ```
 
 **Engineering highlights**
 
-- Kafka-based event ingestion.
+- Event-driven ingestion using Apache Kafka.
 - Spark Structured Streaming for Bronze ingestion.
-- dbt-driven Silver and Gold transformations.
-- Modular SQL and reusable business logic.
+- dbt-based modular transformations.
+- Staging, Intermediate, Silver and Gold data layers.
+- Reusable SQL-based business logic and risk scoring.
 - Data quality, deduplication and rejected-record handling.
-- Historical tracking through dbt snapshots.
+- Historical tracking using dbt snapshots.
 
-**Stack:** Python · Kafka · PySpark · Databricks · Delta Lake · dbt · SQL
+**Tech stack**
+
+`Python` `Kafka` `PySpark` `Databricks` `Delta Lake` `dbt` `SQL`
 
 ---
 
-### 02 / DISTRIBUTED DATA ENGINEERING
+### 02. Distributed Data Engineering & Spark Optimization
 
-*Coming soon — engineering deep dives*
+<kbd>COMING SOON</kbd>
 
-- Spark execution internals and optimization.
-- Partitioning, skew handling and join strategies.
+Deep dives into distributed processing and Spark engineering:
+
+- Spark execution internals and query optimization.
+- Partitioning, data skew and join strategies.
 - Adaptive Query Execution.
+- Memory management and resource tuning.
 - Performance benchmarking and troubleshooting.
 
-### 03 / APACHE ICEBERG ENGINEERING
+### 03. Apache Iceberg Engineering
 
-*Coming soon — lakehouse internals*
+<kbd>COMING SOON</kbd>
+
+Exploring the internals of modern lakehouse table formats:
 
 - Metadata and snapshot management.
-- Compaction and file optimization.
+- Data file compaction and optimization.
 - Schema and partition evolution.
-- Time travel and table maintenance.
+- Time travel and rollback.
+- Table maintenance and operational reliability.
 
 ---
 
-## 🏗️ HOW I APPROACH ENGINEERING
+## 🏗️ ENGINEERING PHILOSOPHY
 
-| Engineering principle | My approach                                       |
-| --------------------- | ------------------------------------------------- |
-| Scalability           | Design for growing data volumes and concurrency   |
-| Performance           | Optimize execution plans and resource consumption |
-| Reliability           | Build recoverable, observable pipelines           |
-| Maintainability       | Modular architecture and reusable components      |
-| Governance            | Data quality, lineage and controlled access       |
-| Leadership            | Technical ownership and engineering excellence    |
+| Principle | Engineering approach |
+|:---|:---|
+| Scalability | Design for increasing data volumes and concurrency |
+| Performance | Optimize execution plans and resource consumption |
+| Reliability | Build observable and recoverable data pipelines |
+| Maintainability | Reusable components and modular architecture |
+| Governance | Data quality, lineage and controlled access |
+| Leadership | Technical ownership and engineering excellence |
 
 ---
 
@@ -183,33 +177,20 @@ A practical implementation of modern data engineering architecture, demonstratin
 
 ---
 
-## 📊 GITHUB ACTIVITY
+<div align="center">
 
-\<div align="center">
+## 💡 BUILDING DATA SYSTEMS. SOLVING HARD PROBLEMS.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=jishanahmad&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=jishanahmad\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jishanahmad&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jishanahmad\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+**ARCHITECTURE · PERFORMANCE · RELIABILITY · LEADERSHIP**
 
-\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=jishanahmad&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=jishanahmad\&theme=tokyonight\&hide_border=true)"/>
+<br/>
 
-\</div>
+<a href="https://github.com/jishanahmad">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
+</a>
 
----
+<br/><br/>
 
-\<div align="center">
+*Thanks for visiting my engineering portfolio!*
 
-### 💡 BUILDING DATA SYSTEMS. SOLVING HARD PROBLEMS.
-
-**Architecture · Engineering · Performance · Leadership**
-
-\<br/>
-
-\<a href="[https://github.com/jishanahmad](https://github.com/jishanahmad)">
-&#x20; \<img src="[https://img.shields.io/badge/Explore%20My%20Engineering%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Engineering%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
-
-*Thanks for stopping by!*
-
-\</div>
+</div>
